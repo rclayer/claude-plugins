@@ -29,8 +29,9 @@ employment.
   queue, verify the job's actual stage names before filtering.
 - To find a specific applicant, pass their name to `search_candidates`, or
   their ID to `get_candidate`.
-- Report recorded application data such as name, job, stage, source, and
-  application date. For qualification assessment, direct the reviewer to the
+- Report recorded application data such as name, job, company, stage,
+  source, application date, last update, application location and locale,
+  and whether a recruiter added the application. For qualification assessment, direct the reviewer to the
   application using the returned `portal_url` when available.
   Keep contact details out of summaries unless needed for the requested task.
   Fetch them with `get_candidate` only when needed.
