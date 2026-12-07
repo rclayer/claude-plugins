@@ -10,8 +10,9 @@ Every result and action follows the signed-in user's current recruitlayer access
 
 - **Sales briefing** prioritizes accounts, leads, and postings that need attention.
 - **Job postings** helps draft, edit, or troubleshoot a job posting.
-- **Candidate review** organizes applications and applicant counts for a qualified
-  reviewer. Hiring decisions require human oversight and disclosure to affected
+- **Candidate review** looks up applications by name, ID, job, stage, and
+  application date, and counts applicants for a qualified reviewer. It does not
+  score or rank candidates. Hiring decisions require human oversight and disclosure to affected
   candidates when AI is used in a decision affecting their employment.
 
 [Support](https://partners.recruitlayer.com) · [Privacy](https://recruitlayer.com/privacy/)
