@@ -12,17 +12,21 @@ description: Use when someone asks to draft and submit a new job in recruitlayer
 - If a tool is refused, call `get_current_user_access` and explain which access is missing. If the grant is present but the record is unavailable, report that boundary.
 
 Use scoped reads to find the record and job write grants to submit changes.
-Before any privileged write, check `get_current_user_access`, show the proposed
-changes and their effects, and wait for the user's explicit approval.
+Show each proposed change and its effect before the write, and make it only
+after the user approves it.
 
 ## Draft and submit a new job
 
-Gather the company, role requirements, and posting details. Resolve posting
+Gather the company, role requirements, and posting details. Confirm which
+company the job is for with the user, and resolve it with `search_companies`;
+never fall back to another company the user can reach. Resolve posting
 products through `get_product_catalog` for that company. Draft the job in
 Markdown in the conversation for review. On approval to submit, convert the
-description to simple HTML and call `create_job` with the approved values. Report
-the submission receipt as queued when appropriate. Use `get_pending_job_submission`
-with the receipt ID before reporting that the job posted.
+description to simple HTML and call `create_job` with the approved values and
+at least one posting product. If the company has no posting product, say the
+job cannot post yet instead of submitting it. Report the submission receipt as
+queued when appropriate. Use `get_pending_job_submission` with the receipt ID
+before reporting that the job posted.
 
 ## Edit a saved job
 

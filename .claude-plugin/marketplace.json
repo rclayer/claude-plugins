@@ -9,7 +9,7 @@
     {
       "name": "recruitlayer",
       "source": "./plugins/recruitlayer",
-      "version": "1.2.0"
+      "version": "1.3.0"
     }
   ]
 }
