@@ -14,7 +14,7 @@ Every result and action follows the signed-in user's current recruitlayer access
   application date, and counts applicants for a qualified reviewer. It does not
   score or rank candidates. Hiring decisions require human oversight and disclosure to affected
   candidates when AI is used in a decision affecting their employment.
-- **Browser handoff** offers to continue in recruitlayer in your browser, with
-  your permission, when a request needs something the tools here do not offer.
+- **Browser handoff** offers to open recruitlayer in your browser, with your
+  permission, when you want to see more than the tools here return.
 
 [Support](https://partners.recruitlayer.com) · [Privacy](https://recruitlayer.com/privacy/)
