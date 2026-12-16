@@ -1,16 +1,20 @@
 ---
 name: browser-handoff
-description: Use when the user wants to see more in recruitlayer than the recruitlayer tools here return. If you can use the user's web browser, offer to open recruitlayer there.
+description: Use when the user wants to see details the recruitlayer tools omit or take an action the tools restrict or don't support. Confirm the plan with the user before using their browser.
 ---
 
 # Browser handoff
 
-The recruitlayer tools here return part of what recruitlayer shows. When the
-user wants to see more than they return:
+If you can use the user's browser, offer to complete the request in
+recruitlayer within the user's account permissions.
 
-1. Say what the tools here returned. Don't fill the gap with guesses.
-2. If you can use the user's web browser, offer to open recruitlayer there so
-   the user can view more. Otherwise, tell the user where to find it.
-3. Open the most specific page you have, such as a record's `portal_url` from a
-   tool result. The user signs in themselves. Never ask for or enter passwords.
-4. Leave what the user does on that page to them.
+1. Explain what the tools can't show or do. Tell the user which page you'll
+   open, what you'll check or change, and what effect the action will have.
+2. Ask the user to confirm the plan. Wait for approval before using the browser.
+3. Once confirmed, start from the most specific page available, such as a
+   record's `portal_url`. Follow the agreed plan. If the scope changes,
+   confirm the revised plan before proceeding.
+4. Report what you found or changed and anything you couldn't verify.
+
+If browser access is unavailable, share the relevant link or explain where
+to go in recruitlayer.

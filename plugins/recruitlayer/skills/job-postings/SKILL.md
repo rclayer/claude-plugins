@@ -24,9 +24,12 @@ products through `get_product_catalog` for that company. Draft the job in
 Markdown in the conversation for review. On approval to submit, convert the
 description to simple HTML and call `create_job` with the approved values and
 at least one posting product. If the company has no posting product, say the
-job cannot post yet instead of submitting it. Report the submission receipt as
-queued when appropriate. Use `get_pending_job_submission` with the receipt ID
-before reporting that the job posted.
+job cannot post yet instead of submitting it. When the receipt's status is
+`awaiting-approval`, the job waits for a company user to approve it in the
+portal: share `portal_url` and `company_url`, and never describe it as posted.
+`approved` means it was approved and posting is under way. Use
+`get_pending_job_submission` with the receipt ID before reporting that the job
+posted.
 
 ## Edit a saved job
 
@@ -34,8 +37,10 @@ Find it with `search_jobs` and read `get_job`. Before proposing a long-text
 replacement, read the complete current field. If it still comes back truncated,
 suggest edits in the conversation. Preserve HTML for job descriptions. For a
 material change to an open posting, explicitly disclose the live edit before
-approval and set `confirm_live_edit` when you call `update_job`. Send only the
-approved fields and report the result.
+approval and set `confirm_live_edit` when you call `update_job`. A job awaiting
+approval has no live posting, so `update_job` changes what the approver will
+review and the job keeps waiting. Send only the approved fields and report the
+result.
 
 ## Diagnose low application delivery
 
