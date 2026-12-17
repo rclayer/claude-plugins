@@ -22,7 +22,10 @@ gaps explicitly.
    bounds when candidate access permits it.
 2. For Compass leads, use `list_compass_subscriptions`. Ask which market to use
    if several match. Pass its `subscription_id` and `view_as` to lead reads and
-   the territory summary. If none match, report that Compass leads are unavailable.
+   the territory summary when measuring leads. If none match, report that
+   Compass leads are unavailable. You can still request an account-only summary.
+   A null lead count means no measurement. Zero means the selected subscription
+   has no visible leads.
    For calls to prospects, use `list_sales_leads` in its returned priority order.
    Hot inbound inquiries come first. Summarize the employer's stated needs where
    present and draft outreach in the conversation for review.
