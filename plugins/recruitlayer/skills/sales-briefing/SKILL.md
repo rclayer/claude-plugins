@@ -20,7 +20,10 @@ gaps explicitly.
    as relevant. Sort expiration results by soonest within the requested window.
    If asked for new applications, use `search_candidates` with the requested time
    bounds when candidate access permits it.
-2. For calls to prospects, use `list_sales_leads` in its returned priority order.
+2. For Compass leads, use `list_compass_subscriptions`. Ask which market to use
+   if several match. Pass its `subscription_id` and `view_as` to lead reads and
+   the territory summary. If none match, report that Compass leads are unavailable.
+   For calls to prospects, use `list_sales_leads` in its returned priority order.
    Hot inbound inquiries come first. Summarize the employer's stated needs where
    present and draft outreach in the conversation for review.
 3. For an account call, use `get_company` and `search_jobs` for the account and
